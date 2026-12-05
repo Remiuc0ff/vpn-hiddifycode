@@ -1,9 +1,9 @@
 #profile-title: TON 618 🕳️
 #support-url: https://t.me/hiddifycode
 #profile-update-interval: 1
-#subscription-userinfo: upload=0; download=40728527932921; used=40728527932921; total=0; expire=4102444800
-#last-sync: 2026-12-05 05:28:22
-#announce: 🌌 TON 618 | Обновлено: 05.12.2026 05:28 | @remiuc
+#subscription-userinfo: upload=0; download=40734823445855; used=40734823445855; total=0; expire=4102444800
+#last-sync: 2026-12-05 06:28:30
+#announce: 🌌 TON 618 | Обновлено: 05.12.2026 06:28 | @remiuc
 vless://a46cb8db-f129-4d33-8f6c-d7af5316028c@194.55.239.50:443?encryption=none&type=tcp&security=tls&sni=bypass-main.aksay.pro&fp=firefox&alpn=h2%2Chttp%2F1.1&fm=%7B%22tcp%22%3A%5B%7B%22type%22%3A%22header-custom%22%2C%22settings%22%3A%7B%22clients%22%3A%5B%5D%2C%22servers%22%3A%5B%5B%7B%22type%22%3A%22str%22%2C%22packet%22%3A%22SSH-2.0-OpenSSH_9.6p1%20Ubuntu-3ubuntu13.5%5Cr%5Cn%22%7D%5D%5D%7D%7D%5D%7D#%F0%9F%87%B7%F0%9F%87%BA%20%D0%A0%D0%BE%D1%81%D1%81%D0%B8%D1%8F%20%231
 vless://a46cb8db-f129-4d33-8f6c-d7af5316028c@179.43.188.13:443?encryption=none&type=grpc&mode=gun&security=reality&sni=cdn.shopify.com&fp=firefox&pbk=VD978V7z6zBtPF4aKj1BayRaKusCUiTo7klSylUUtl4&sid=aea6d979dcc6ae30#%F0%9F%87%A8%F0%9F%87%AD%20%D0%A8%D0%B2%D0%B5%D0%B9%D1%86%D0%B0%D1%80%D0%B8%D1%8F
 vless://a46cb8db-f129-4d33-8f6c-d7af5316028c@89.223.6.106:443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=storage.yandexcloud.net&fp=firefox&pbk=5ynvJNBVMO6X86JtXfa1eelKE9dQh9q9693X1rA23wo&sid=026cb5f83f28c41b#%F0%9F%87%A8%F0%9F%87%AD%20%D0%A8%D0%B2%D0%B5%D0%B9%D1%86%D0%B0%D1%80%D0%B8%D1%8F%20(%D0%BC%D0%BE%D0%B1%D0%B8%D0%BB%D1%8C%D0%BD%D1%8B%D0%B5%20%D1%81%D0%B5%D1%82%D0%B8)
