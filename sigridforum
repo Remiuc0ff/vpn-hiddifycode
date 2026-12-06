@@ -2,7 +2,7 @@
 #support-url: https://t.me/hiddifycode
 #profile-update-interval: 1
 #subscription-userinfo: upload=0; download=4735692386486; used=4735692386486; total=0; expire=4102444800
-#last-sync: 2026-12-06 12:49:47
+#last-sync: 2026-12-06 12:54:58
 #announce: 🌐 Создатель этой хуйни @remiuc                                                                                                      🌟 Sigrid VPN — твой VPN для работы и повседневных задач!                                                                                                                   📡 Наш форум!: @sigridforum
 hysteria2://cae9b12d-a79c-43bb-bc27-5e55aa954d0b@134.17.94.223:443?sni=by01.botovod.space#%F0%9F%87%A7%F0%9F%87%BE%20%F0%9F%8E%AE%20%E2%99%BE%EF%B8%8F%20Belarus%20%7C%20Hysteria2
 vless://bb91dcce-035d-4759-b2d5-bd5bd63a283c@uk.amplik.net:443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=0i-fDIp7gM6Av_OJGSanSKPpJlF-nqBUyq7c_eMh5VE&security=reality&sid=be34ffff37ae&sni=uk.amplik.net&type=tcp#%F0%9F%87%AC%F0%9F%87%A7%20%E2%99%BE%EF%B8%8F%20United%20Kingdom%20%7C%20TCP-1
@@ -45,6 +45,7 @@ hysteria2://96c05d38-f509-4968-8970-4a11918983ec@48.102.202.77:443?sni=nl-reserv
 vless://a449d403-11e5-4378-a215-b9b3c1c4e21d@45.91.54.166:35813?encryption=none&fp=firefox&mode=auto&path=%2F8f389f2531b4&pbk=g9rvM3MGbs4dddt1ubj3KsjRcqqU2aknJU3bArFooyE&security=reality&sid=890d6e860def038e&sni=jp.jetstoreapp.ru&type=xhttp#%F0%9F%87%AF%F0%9F%87%B5%20%F0%9F%A4%96%20%E2%99%BE%EF%B8%8F%20Japan%20%7C%20XHTTP%20%28AI%29
 vless://eae7dbe5-2ccf-46e1-88fd-dc6106c26ecf@storage.plumstatic.com:443?type=ws&path=%2Fws&security=tls&sni=storage.plumstatic.com#%F0%9F%87%AF%F0%9F%87%B5%20%E2%99%BE%EF%B8%8F%20Japan%20%7C%20WebSocket
 vless://abf51bb0-d189-457f-b081-efc15a10a45d@45.91.54.166:34812?encryption=none&fp=firefox&mode=gun&pbk=3g6uVc70EKi_XPzCTcZj_p77XJPpVUZvFNUPew4s0iU&security=reality&serviceName=7acacc2cc9d3&sid=8643513c64b7f35e&sni=cz2.jetstoreapp.ru&type=grpc#%F0%9F%87%A8%F0%9F%87%BF%20%E2%99%BE%EF%B8%8F%20Czech%20%7C%20gRPC-1
+vless://a449d403-11e5-4378-a215-b9b3c1c4e21d@51.250.88.208:27812?encryption=none&fp=firefox&mode=gun&pbk=3g6uVc70EKi_XPzCTcZj_p77XJPpVUZvFNUPew4s0iU&security=reality&serviceName=7acacc2cc9d3&sid=8643513c64b7f35e&sni=cz2.jetstoreapp.ru&type=grpc#%F0%9F%87%A8%F0%9F%87%BF%20%E2%99%BE%EF%B8%8F%20Czech%20%7C%20gRPC-2
 trojan://2c366360-0333-4738-9423-6d5b378e3594@zhilegelian3.bpca2026.top:443?allowInsecure=0&peer=zhilegelian3.bpca2026.top&sni=zhilegelian3.bpca2026.top&type=ws&path=%2Fimages&host=zhilegelian3.bpca2026.top#%F0%9F%87%B9%F0%9F%87%BC%20%F0%9F%A4%96%20%E2%99%BE%EF%B8%8F%20Taiwan%20%7C%20TROJAN-1%20%28AI%29
 trojan://2c366360-0333-4738-9423-6d5b378e3594@zhilegelian2.bpca2026.top:443?allowInsecure=0&peer=zhilegelian2.bpca2026.top&sni=zhilegelian2.bpca2026.top&type=ws&path=%2Fimages&host=zhilegelian2.bpca2026.top#%F0%9F%87%B9%F0%9F%87%BC%20%F0%9F%A4%96%20%E2%99%BE%EF%B8%8F%20Taiwan%20%7C%20TROJAN-2%20%28AI%29
 vless://46887939-0fc7-4353-b9b9-f1f97ab0630f@185.86.147.77:10091?flow=xtls-rprx-vision&security=reality&sni=185.86.147.77&fp=firefox&pbk=fpAoJ_4IHyRsIOo7KDxBNA6of11EJlOQ-pmjIWRTJBg&sid=abcd&allowInsecure=0#%F0%9F%87%A6%F0%9F%87%B9%20%F0%9F%A4%96%20%E2%99%BE%EF%B8%8F%20Austria%20%7C%20TCP%20%28AI%29
