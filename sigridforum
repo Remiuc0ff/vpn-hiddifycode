@@ -2,7 +2,7 @@
 #support-url: https://t.me/hiddifycode
 #profile-update-interval: 1
 #subscription-userinfo: upload=0; download=4735692386486; used=4735692386486; total=0; expire=4102444800
-#last-sync: 2026-12-06 19:14:08
+#last-sync: 2026-12-06 19:19:17
 #announce: 🌐 Создатель этой хуйни @remiuc                                                                                                      🌟 Sigrid VPN — твой VPN для работы и повседневных задач!                                                                                                                   📡 Наш форум!: @sigridforum
 vless://4ce9e8ce-4fd3-4a66-9176-ea72c19f6b7e@2.27.11.161:443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=MqQAYrIQkgcGdZ7aCxzCfDiupQEb35ILyP3RGZTPQhw&security=reality&sid=2710a0a59e63c9af&sni=imgsized.asfqwdf.online&type=tcp#%F0%9F%87%AB%F0%9F%87%AE%20%F0%9F%A4%96%20%E2%99%BE%EF%B8%8F%20Finland%20%7C%20TCP%20%28AI%29
 vless://cd4ffcc0-c1cc-4ffe-843d-202abc332dbe@199.232.175.52:443?type=xhttp&security=tls&sni=avatars.steamstatic.com&fp=chrome&alpn=h3&host=finka.global.ssl.fastly.net&path=%2Fcf&mode=packet-up&allowInsecure=1&encryption=none#%F0%9F%87%AB%F0%9F%87%AE%20%F0%9F%A4%96%20%E2%99%BE%EF%B8%8F%20Finland%20%7C%20XHTTP%20%28AI%29
@@ -12,7 +12,6 @@ hysteria2://113d313c-ba65-0001-af7b-c33441d9f6b2@176.108.253.141:443?alpn=h3&fp=
 hysteria2://b0e219f0-0caa-0001-a202-dccc408afe61@176.108.253.141:443?alpn=h3&fp=chrome&pcs=215ff2c823295f9370133d06d6b48276e45b35546e5b5acb7634eedd402fde4f&sni=ouvlfjgijrshkcinmb.fcloudservices.site#%F0%9F%87%AB%F0%9F%87%AE%20%F0%9F%8E%AE%20%E2%99%BE%EF%B8%8F%20Finland%20%7C%20Hysteria2-2
 vless://eabde383-a0a3-0001-8411-72f47c965c73@176.108.253.141:443?alpn=h2%2Chttp%2F1.1&encryption=none&fp=chrome&pcs=215ff2c823295f9370133d06d6b48276e45b35546e5b5acb7634eedd402fde4f&security=tls&sni=ouvlfjgijrshkcinmb.fcloudservices.site&type=tcp#%F0%9F%87%B3%F0%9F%87%B1%20%E2%99%BE%EF%B8%8F%20Netherlands%20%7C%20TCP
 vless://40af2e3c-2db0-45fe-9612-f05a76b1cafd@194.146.223.27:443?encryption=none&type=xhttp&path=%2Fx7k2m9qa&mode=auto&extra=%7B%22mode%22%3A%22auto%22%2C%22xPaddingBytes%22%3A%22100-1000%22%7D&security=reality&sni=www.hornbach.de&fp=chrome&pbk=fB9Et0wHPMI61I3Y4UiS_0WmXoNYF7slrm9tLxKIRWs&sid=916f4eab#%F0%9F%87%B3%F0%9F%87%B1%20%E2%99%BE%EF%B8%8F%20Netherlands%20%7C%20XHTTP
-trojan://zt7o-SC3M8WQtvdz8VaZD-J_yGYLY2UJ@ru.maxiproxy.net:32126?type=tcp&security=tls&sni=ru.maxiproxy.net&fp=chrome&alpn=http%2F1.1#%F0%9F%87%B3%F0%9F%87%B1%20%F0%9F%A4%96%20%E2%99%BE%EF%B8%8F%20Netherlands%20%7C%20TROJAN-1%20%28AI%29
 trojan://zt7o-SC3M8WQtvdz8VaZD-J_yGYLY2UJ@rg.maxiproxy.net:36423?type=tcp&security=tls&sni=rg.maxiproxy.net&fp=qq&alpn=http%2F1.1#%F0%9F%87%B3%F0%9F%87%B1%20%F0%9F%A4%96%20%E2%99%BE%EF%B8%8F%20Netherlands%20%7C%20TROJAN-2%20%28AI%29
 hysteria2://a4b069f8-c87a-424a-a196-46743963f06c@s2.gvard-s1.ru:1443?alpn=h3&fp=firefox&sni=s2.gvard-s1.ru#%F0%9F%87%B3%F0%9F%87%B1%20%F0%9F%8E%AE%20%E2%99%BE%EF%B8%8F%20Netherlands%20%7C%20Hysteria2-1
 hysteria2://7f1247d6-2896-0001-9dcb-209310fc435f@176.108.253.141:443?alpn=h3&fp=chrome&pcs=215ff2c823295f9370133d06d6b48276e45b35546e5b5acb7634eedd402fde4f&sni=ouvlfjgijrshkcinmb.fcloudservices.site#%F0%9F%87%B3%F0%9F%87%B1%20%F0%9F%8E%AE%20%E2%99%BE%EF%B8%8F%20Netherlands%20%7C%20Hysteria2-2
