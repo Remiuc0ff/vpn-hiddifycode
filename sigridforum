@@ -2,7 +2,7 @@
 #support-url: https://t.me/hiddifycode
 #profile-update-interval: 1
 #subscription-userinfo: upload=0; download=4735692386486; used=4735692386486; total=0; expire=4102444800
-#last-sync: 2026-12-07 01:07:42
+#last-sync: 2026-12-07 01:13:31
 #announce: 🌐 Создатель этой хуйни @remiuc                                                                                                      🌟 Sigrid VPN — твой VPN для работы и повседневных задач!                                                                                                                   📡 Наш форум!: @sigridforum
 vless://00000000-0000-0001-0000-000000000000@176.114.83.149:443?encryption=none&security=tls&sni=ybozcecwygfzwnshos.fcloudservices.site&alpn=h2%2C%20http%2F1.1&fp=firefox&type=tcp&headerType=none#%F0%9F%87%AB%F0%9F%87%AE%20%F0%9F%A4%96%20%E2%99%BE%EF%B8%8F%20Finland%20%7C%20TCP%20%28AI%29
 vless://cd4ffcc0-c1cc-4ffe-843d-202abc332dbe@199.232.175.52:443?type=xhttp&security=tls&sni=avatars.steamstatic.com&fp=chrome&alpn=h3&host=finka.global.ssl.fastly.net&path=%2Fcf&mode=packet-up&allowInsecure=1&encryption=none#%F0%9F%87%AB%F0%9F%87%AE%20%F0%9F%A4%96%20%E2%99%BE%EF%B8%8F%20Finland%20%7C%20XHTTP%20%28AI%29
@@ -20,6 +20,7 @@ vless://fedcf544-dc4f-4160-affc-d6aa35fc7e58@89.208.211.44:443?alpn=h2&encryptio
 hysteria2://cf9839d0-9b4c-0001-94df-60949c8ac616@176.114.83.153:443?alpn=h3&fp=chrome&pcs=07ce31eb1794e3fbaaccf4ce852b41722a84266353903dcd5136774006c9a07e&sni=lazpynmupcjfvkguwy.fcloudservices.site#%F0%9F%87%B3%F0%9F%87%B1%20%F0%9F%8E%AE%20%E2%99%BE%EF%B8%8F%20Netherlands%20%7C%20Hysteria2-1
 hysteria2://5a8ef596-8fa5-0001-80c5-895f54ca6102@176.114.83.153:443?alpn=h3&fp=chrome&pcs=07ce31eb1794e3fbaaccf4ce852b41722a84266353903dcd5136774006c9a07e&sni=lazpynmupcjfvkguwy.fcloudservices.site#%F0%9F%87%B3%F0%9F%87%B1%20%F0%9F%8E%AE%20%E2%99%BE%EF%B8%8F%20Netherlands%20%7C%20Hysteria2-2
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpvWklvQTY5UTh5aGNRVjhrYTNQYTNB@82.38.31.35:8080#%F0%9F%87%B3%F0%9F%87%B1%20%E2%99%BE%EF%B8%8F%20Netherlands%20%7C%20Shadowsocks-1
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.189:8080#%F0%9F%87%B3%F0%9F%87%B1%20%E2%99%BE%EF%B8%8F%20Netherlands%20%7C%20Shadowsocks-2
 vless://495e1e92-ae65-4419-9812-ced098b99e36@dk.netgridflow.com:443?encryption=none&flow=xtls-rprx-vision&fp=qq&pbk=nilJ07r1KZ0-KhmRNYeICXGhM9HeG9uxnRaqjYz3fWg&security=reality&sid=bbe7cea59ba5fc76&sni=dk.netgridflow.com&spx=%2F&type=tcp#%F0%9F%87%A9%F0%9F%87%B0%20%E2%99%BE%EF%B8%8F%20Denmark%20%7C%20TCP
 vless://eb6f652f-ea57-4058-9b00-ab765cd695a0@app.streamru15.net:443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=bkKOiMl4vnU10lZSEEL0Uj5dqKKNXW8I2t86Fo9sVmw&security=reality&sid=7594d4e0&sni=app.streamru15.net&spx=%2F&type=tcp#%F0%9F%87%B1%F0%9F%87%B9%20%F0%9F%A4%96%20%E2%99%BE%EF%B8%8F%20Lithuania%20%7C%20TCP%20%28AI%29
 vless://eb6f652f-ea57-4058-9b00-ab765cd695a0@app.tronglob5.net:443?encryption=none&fp=firefox&mode=gun&security=tls&serviceName=catalog.media.v2.Chunk&sni=app.tronglob5.net&type=grpc#%F0%9F%87%B1%F0%9F%87%B9%20%F0%9F%A4%96%20%E2%99%BE%EF%B8%8F%20Lithuania%20%7C%20gRPC%20%28AI%29
