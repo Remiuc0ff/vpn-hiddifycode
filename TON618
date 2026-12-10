@@ -1,9 +1,9 @@
 #profile-title: TON 618 🛰
 #support-url: https://t.me/hiddifycode
 #profile-update-interval: 1
-#subscription-userinfo: upload=0; download=48410040068100; used=48410040068100; total=0; expire=4102444800
-#last-sync: 2026-12-10 21:14:56
-#announce: 🌌 TON 618 | Обновлено: 10.12.2026 21:14 | @remiuc
+#subscription-userinfo: upload=0; download=48414008416367; used=48414008416367; total=0; expire=4102444800
+#last-sync: 2026-12-10 21:20:28
+#announce: 🌌 TON 618 | Обновлено: 10.12.2026 21:20 | @remiuc
 vless://5a65c79c-13b4-41ea-ad5b-6c8b784b3e62@185.105.109.101:443?type=tcp&security=reality&sni=unlockvpn.online&fp=firefox&pbk=Dxm2tT6yInqaqenPOO41WCrIzrKheX8p2FEZuw7DDV4&sid=92f415b9a31a7eb5&spx=/&encryption=none&flow=xtls-rprx-vision#%F0%9F%87%B7%F0%9F%87%BA%20%D0%A0%D0%BE%D1%81%D1%81%D0%B8%D1%8F%20%231
 vless://5a65c79c-13b4-41ea-ad5b-6c8b784b3e62@95.142.42.160:443?type=tcp&security=reality&sni=unlockvpn.online&fp=firefox&pbk=kUba6hHnmxG7PcL6HGZQisYj78ktQY6uWv3yytFQP2k&sid=c686b42204cb8a2c&spx=/&encryption=none&flow=xtls-rprx-vision#%F0%9F%87%B7%F0%9F%87%BA%20%D0%A0%D0%BE%D1%81%D1%81%D0%B8%D1%8F%20%232
 vless://5a65c79c-13b4-41ea-ad5b-6c8b784b3e62@72.56.237.218:443?type=tcp&security=reality&sni=unlockvpn.online&fp=firefox&pbk=0tpu5Zb4rIJ9i2kIYhvbdvbTH5iSWN--YTAMEEqDuSc&sid=1da13f03d6fd4ef3&spx=/&encryption=none&flow=xtls-rprx-vision#%F0%9F%87%B7%F0%9F%87%BA%20%D0%A0%D0%BE%D1%81%D1%81%D0%B8%D1%8F%20%233
@@ -13,6 +13,5 @@ vless://5a65c79c-13b4-41ea-ad5b-6c8b784b3e62@72.56.237.218:443?type=tcp&security
 vless://fe46a700-2331-4940-9b05-21c9d5ae87b1@avacado.chick-chirik.com:443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=avacado.chick-chirik.com&fp=firefox&pbk=bi6nc3_PcMa3ZxOkUH87JrRz8E7yiBJpv6Qnr46HCDY&sid=4098a82e9c343413#%F0%9F%87%A9%F0%9F%87%AA%D0%93%D0%B5%D1%80%D0%BC%D0%B0%D0%BD%D0%B8%D1%8F%E2%9A%A1%EF%B8%8F
 vless://fe46a700-2331-4940-9b05-21c9d5ae87b1@lve.chick-chirik.com:443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=lv-forward-test.chick-chirik.com&fp=firefox&pbk=OO9Wo9lS8krZGRCqE7LfulT1ge4yUvWL18npqlswynI&sid=14cb261561314187#%F0%9F%87%B1%F0%9F%87%BB%D0%9B%D0%B0%D1%82%D0%B2%D0%B8%D1%8F%E2%9A%A1%EF%B8%8F
 hysteria2://fe46a700-2331-4940-9b05-21c9d5ae87b1@ee.chick-chirik.com:443/?sni=nl.chick-chirik.com&fm=%7B%22quicParams%22%3A%7B%22debug%22%3Afalse%2C%22congestion%22%3A%22bbr%22%7D%7D#%F0%9F%87%AA%F0%9F%87%AA%D0%AD%D1%81%D1%82%D0%BE%D0%BD%D0%B8%D1%8F%E2%9A%A1%EF%B8%8F
-vless://7e3b4184-f063-4625-8686-9f7ff82818b5@avacado.chick-chirik.com:443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=avacado.chick-chirik.com&fp=firefox&pbk=bi6nc3_PcMa3ZxOkUH87JrRz8E7yiBJpv6Qnr46HCDY&sid=4098a82e9c343413#%F0%9F%87%A9%F0%9F%87%AA%D0%93%D0%B5%D1%80%D0%BC%D0%B0%D0%BD%D0%B8%D1%8F%E2%9A%A1%EF%B8%8F
 vless://7e3b4184-f063-4625-8686-9f7ff82818b5@lve.chick-chirik.com:443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=lv-forward-test.chick-chirik.com&fp=firefox&pbk=OO9Wo9lS8krZGRCqE7LfulT1ge4yUvWL18npqlswynI&sid=14cb261561314187#%F0%9F%87%B1%F0%9F%87%BB%D0%9B%D0%B0%D1%82%D0%B2%D0%B8%D1%8F%E2%9A%A1%EF%B8%8F
 hysteria2://7e3b4184-f063-4625-8686-9f7ff82818b5@ee.chick-chirik.com:443/?sni=nl.chick-chirik.com&fm=%7B%22quicParams%22%3A%7B%22debug%22%3Afalse%2C%22congestion%22%3A%22bbr%22%7D%7D#%F0%9F%87%AA%F0%9F%87%AA%D0%AD%D1%81%D1%82%D0%BE%D0%BD%D0%B8%D1%8F%E2%9A%A1%EF%B8%8F
