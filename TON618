@@ -1,9 +1,9 @@
 #profile-title: TON 618 🛰
 #support-url: https://t.me/hiddifycode
 #profile-update-interval: 1
-#subscription-userinfo: upload=0; download=43779753109909; used=43779753109909; total=0; expire=4102444800
-#last-sync: 2026-12-10 14:00:47
-#announce: 🌌 TON 618 | Обновлено: 10.12.2026 14:00 | @remiuc
+#subscription-userinfo: upload=0; download=43785932224376; used=43785932224376; total=0; expire=4102444800
+#last-sync: 2026-12-10 14:06:15
+#announce: 🌌 TON 618 | Обновлено: 10.12.2026 14:06 | @remiuc
 vless://e117a2ec-a499-4eef-b783-751c3f2a2f04@fi.xenovpn.top:443?encryption=none&flow=xtls-rprx-vision&type=tcp&headerType=none&security=reality&sni=fi.xenovpn.top&fp=firefox&pbk=5d73hwUBkVYgpoy_H4Rsq64LqklNZB-mwXcMj2W7XV0&sid=bd0772b42160b76b&fm=%7B%22tcp%22%3A%5B%7B%22type%22%3A%22fragment%22%2C%22settings%22%3A%7B%22length%22%3A%2210-20%22%2C%22packets%22%3A%22tlshello%22%2C%22interval%22%3A%2210-20%22%7D%7D%5D%7D#%F0%9F%87%AB%F0%9F%87%AE%20%D0%A4%D0%B8%D0%BD%D0%BB%D1%8F%D0%BD%D0%B4%D0%B8%D1%8F%20%7C%20xeno_60466
 vless://e117a2ec-a499-4eef-b783-751c3f2a2f04@gr-akenai.xenovpn.top:443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=gr-akenai.xenovpn.top&fp=firefox&pbk=d2nNQU-hJWYlO4u4wDySIJrOpv3U1j7hRFV9UeNyDzQ&fm=%7B%22tcp%22%3A%5B%7B%22type%22%3A%22fragment%22%2C%22settings%22%3A%7B%22length%22%3A%2210-20%22%2C%22packets%22%3A%22tlshello%22%2C%22interval%22%3A%2210-20%22%7D%7D%5D%7D#%F0%9F%87%A9%F0%9F%87%AA%20%D0%93%D0%B5%D1%80%D0%BC%D0%B0%D0%BD%D0%B8%D1%8F
 vless://e117a2ec-a499-4eef-b783-751c3f2a2f04@nl.waterof.shop:443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=nl.waterof.shop&fp=firefox&pbk=Lvq56q6vq84q7H8S4AcKMOYfAd5BTPLD4ISPd5KQ_20&fm=%7B%22tcp%22%3A%5B%7B%22type%22%3A%22fragment%22%2C%22settings%22%3A%7B%22length%22%3A%2210-20%22%2C%22packets%22%3A%22tlshello%22%2C%22interval%22%3A%2210-20%22%7D%7D%5D%7D#%F0%9F%87%B3%F0%9F%87%B1%D0%9D%D0%B8%D0%B4%D0%B5%D1%80%D0%BB%D0%B0%D0%BD%D0%B4%D1%8B
