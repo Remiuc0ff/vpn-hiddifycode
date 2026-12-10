@@ -1,13 +1,7 @@
 #profile-title: TON 618 🛰
 #support-url: https://t.me/hiddifycode
 #profile-update-interval: 1
-#subscription-userinfo: upload=0; download=43473262449231; used=43473262449231; total=0; expire=4102444800
-#last-sync: 2026-12-09 23:57:15
-#announce: 🌌 TON 618 | Обновлено: 09.12.2026 23:57 | @remiuc
-vless://5a65c79c-13b4-41ea-ad5b-6c8b784b3e62@185.105.109.101:12443?type=xhttp&security=tls&sni=h3-in3.meshbeat.online&alpn=h3&path=/h3/4010cac8f1ea0e03ae436237&host=h3-in3.meshbeat.online&mode=packet-up&encryption=none#%F0%9F%87%B7%F0%9F%87%BA%20%D0%A0%D0%BE%D1%81%D1%81%D0%B8%D1%8F%20%231
-vless://5a65c79c-13b4-41ea-ad5b-6c8b784b3e62@95.142.42.160:12443?type=xhttp&security=tls&sni=h3-in4.meshbeat.online&alpn=h3&path=/h3/8699b64124227d7d78f78fd5&host=h3-in4.meshbeat.online&mode=packet-up&encryption=none#%F0%9F%87%B7%F0%9F%87%BA%20%D0%A0%D0%BE%D1%81%D1%81%D0%B8%D1%8F%20%232
-vless://5a65c79c-13b4-41ea-ad5b-6c8b784b3e62@185.105.109.101:13443?type=xhttp&security=tls&sni=h3-in3.meshbeat.online&alpn=h3&path=/h3/4df755e7236d760dc6ac8b02&host=h3-in3.meshbeat.online&mode=packet-up&encryption=none#%F0%9F%87%B7%F0%9F%87%BA%20%D0%A0%D0%BE%D1%81%D1%81%D0%B8%D1%8F%20%233
-vless://5a65c79c-13b4-41ea-ad5b-6c8b784b3e62@95.142.42.160:13443?type=xhttp&security=tls&sni=h3-in4.meshbeat.online&alpn=h3&path=/h3/7689136e6a3a0c8faf68e775&host=h3-in4.meshbeat.online&mode=packet-up&encryption=none#%F0%9F%87%B7%F0%9F%87%BA%20%D0%A0%D0%BE%D1%81%D1%81%D0%B8%D1%8F%20%234
-vless://5a65c79c-13b4-41ea-ad5b-6c8b784b3e62@185.105.109.101:12443?type=xhttp&security=tls&sni=h3-in3.meshbeat.online&alpn=h3&path=/h3/4010cac8f1ea0e03ae436237&host=h3-in3.meshbeat.online&mode=packet-up&encryption=none#%F0%9F%87%B3%F0%9F%87%B1%20%D0%A1%D0%B5%D1%80%D0%B2%D0%B5%D1%80%2096%28R2%29
-vless://5a65c79c-13b4-41ea-ad5b-6c8b784b3e62@95.142.42.160:12443?type=xhttp&security=tls&sni=h3-in4.meshbeat.online&alpn=h3&path=/h3/8699b64124227d7d78f78fd5&host=h3-in4.meshbeat.online&mode=packet-up&encryption=none#%F0%9F%87%B3%F0%9F%87%B1%20%D0%A1%D0%B5%D1%80%D0%B2%D0%B5%D1%80%2096%28R3%29
-vless://5a65c79c-13b4-41ea-ad5b-6c8b784b3e62@95.142.42.160:13443?type=xhttp&security=tls&sni=h3-in4.meshbeat.online&alpn=h3&path=/h3/7689136e6a3a0c8faf68e775&host=h3-in4.meshbeat.online&mode=packet-up&encryption=none#%F0%9F%87%B3%F0%9F%87%B1%20%D0%A1%D0%B5%D1%80%D0%B2%D0%B5%D1%80%2097%28R3%29
+#subscription-userinfo: upload=0; download=43473589867847; used=43473589867847; total=0; expire=4102444800
+#last-sync: 2026-12-10 00:02:39
+#announce: 🌌 TON 618 | Обновлено: 10.12.2026 00:02 | @remiuc
+vless://5a65c79c-13b4-41ea-ad5b-6c8b784b3e62@95.142.42.160:13443?type=xhttp&security=tls&sni=h3-in4.meshbeat.online&alpn=h3&path=/h3/7689136e6a3a0c8faf68e775&host=h3-in4.meshbeat.online&mode=packet-up&encryption=none#%F0%9F%87%B7%F0%9F%87%BA%20%D0%A0%D0%BE%D1%81%D1%81%D0%B8%D1%8F%20%231
