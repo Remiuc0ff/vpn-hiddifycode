@@ -1,9 +1,10 @@
 #profile-title: TON 618 🛰
 #support-url: https://t.me/hiddifycode
 #profile-update-interval: 1
-#subscription-userinfo: upload=0; download=64948166956464; used=64948166956464; total=0; expire=4102444800
-#last-sync: 2026-12-11 13:32:17
-#announce: 🌌 TON 618 | Обновлено: 11.12.2026 13:32 | @remiuc
+#subscription-userinfo: upload=0; download=64974723453488; used=64974723453488; total=0; expire=4102444800
+#last-sync: 2026-12-11 13:37:59
+#announce: 🌌 TON 618 | Обновлено: 11.12.2026 13:37 | @remiuc
+vless://fe46a700-2331-4940-9b05-21c9d5ae87b1@nl.chick-chirik.com:443?encryption=none&type=ws&path=%2Fc34793d61204&host=nl.chick-chirik.com&security=tls&sni=nl.chick-chirik.com&fp=chrome&alpn=http%2F1.1#%F0%9F%87%B3%F0%9F%87%B1%D0%9D%D0%B8%D0%B4%D0%B5%D1%80%D0%BB%D0%B0%D0%BD%D0%B4%D1%8B%20Multi%E2%9A%A1%EF%B8%8F
 vless://fe46a700-2331-4940-9b05-21c9d5ae87b1@avacado.chick-chirik.com:443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=avacado.chick-chirik.com&fp=firefox&pbk=bi6nc3_PcMa3ZxOkUH87JrRz8E7yiBJpv6Qnr46HCDY&sid=4098a82e9c343413#%F0%9F%87%A9%F0%9F%87%AA%D0%93%D0%B5%D1%80%D0%BC%D0%B0%D0%BD%D0%B8%D1%8F%E2%9A%A1%EF%B8%8F
 vless://fe46a700-2331-4940-9b05-21c9d5ae87b1@finland-entry.chick-team.ru:18558?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=fi.chick-team.ru&fp=firefox&pbk=MXfd9WXeMKb5RApiIBz3do37MVVs7eSjAolIRoVT6zk&sid=26b1888d30cae1f1&fm=%7B%22tcp%22%3A%5B%7B%22type%22%3A%22fragment%22%2C%22settings%22%3A%7B%22delay%22%3A%220%22%2C%22length%22%3A%2210-20%22%2C%22packets%22%3A%22tlshello%22%7D%7D%5D%7D#%F0%9F%87%AB%F0%9F%87%AE%D0%A4%D0%B8%D0%BD%D0%BB%D1%8F%D0%BD%D0%B4%D0%B8%D1%8F-2
 hysteria2://fe46a700-2331-4940-9b05-21c9d5ae87b1@ee.chick-chirik.com:443/?sni=nl.chick-chirik.com&fm=%7B%22quicParams%22%3A%7B%22debug%22%3Afalse%2C%22congestion%22%3A%22bbr%22%7D%7D#%F0%9F%87%AA%F0%9F%87%AA%D0%AD%D1%81%D1%82%D0%BE%D0%BD%D0%B8%D1%8F%E2%9A%A1%EF%B8%8F
