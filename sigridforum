@@ -2,7 +2,7 @@
 #support-url: https://t.me/hiddifycode
 #profile-update-interval: 1
 #subscription-userinfo: upload=0; download=34940090733458; used=34940090733458; total=0; expire=4102444800
-#last-sync: 2026-12-17 23:04:03
+#last-sync: 2026-12-17 23:09:11
 #announce: 🌐 Создатель этой хуйни @remiuc                                                                                                      🌟 Sigrid VPN — твой VPN для работы и повседневных задач!                                                                                                                   📡 Наш форум!: @sigridforum
 vless://6f34a071-9a87-00e6-b01a-4b5a5c95e552@139.100.213.149:443?security=tls&sni=ez-pz.top&type=ws&path=%2Fws-d3dce97ffc67ffae781a6122#%F0%9F%87%A6%F0%9F%87%BA%20%D0%90%D0%B2%D1%81%D1%82%D1%80%D0%B0%D0%BB%D0%B8%D1%8F%20%231%28%40hiddifycode%29
 vless://6f34a071-9a87-00c8-b01a-4b5a5c95e552@139.100.213.149:443?security=tls&sni=ez-pz.top&type=ws&path=%2Fws-d3dce97ffc67ffae781a6122#%F0%9F%87%A6%F0%9F%87%BA%20%D0%90%D0%B2%D1%81%D1%82%D1%80%D0%B0%D0%BB%D0%B8%D1%8F%20%232%28%40hiddifycode%29
@@ -243,6 +243,7 @@ vless://35b16659-6eea-4fd8-85ff-2a419ee275f4@31.76.120.220:8443?flow=xtls-rprx-v
 vless://f3fc37d0-262c-4545-bfb6-89905405ed14@193.233.23.187:4443?security=reality&sni=www.wikipedia.org&fp=firefox&pbk=dY1BlEfqsT3LNPjCkXoPL81jXjR3Pw7x0d6V4J-_bzk&sid=8c2a1950542261ee&type=xhttp&path=%2F&mode=auto#%F0%9F%87%AB%F0%9F%87%AE%20%D0%A4%D0%B8%D0%BD%D0%BB%D1%8F%D0%BD%D0%B4%D0%B8%D1%8F%20%234%28%40hiddifycode%29
 vless://f3fc37d0-262c-4545-bfb6-89905405ed14@193.233.23.187:8443?security=reality&sni=www.wikipedia.org&fp=firefox&pbk=dY1BlEfqsT3LNPjCkXoPL81jXjR3Pw7x0d6V4J-_bzk&sid=8c2a1950542261ee&type=grpc&serviceName=www_grpc&mode=gun#%F0%9F%87%AB%F0%9F%87%AE%20%D0%A4%D0%B8%D0%BD%D0%BB%D1%8F%D0%BD%D0%B4%D0%B8%D1%8F%20%235%28%40hiddifycode%29
 vless://f3fc37d0-262c-4545-bfb6-89905405ed14@193.233.23.187:443?flow=xtls-rprx-vision&security=reality&sni=www.wikipedia.org&fp=firefox&pbk=dY1BlEfqsT3LNPjCkXoPL81jXjR3Pw7x0d6V4J-_bzk&sid=8c2a1950542261ee#%F0%9F%87%AB%F0%9F%87%AE%20%D0%A4%D0%B8%D0%BD%D0%BB%D1%8F%D0%BD%D0%B4%D0%B8%D1%8F%20%236%28%40hiddifycode%29
+vless://8e5a9245-1b37-49be-bf93-3a155fec19de@13.140.80.146:433?flow=xtls-rprx-vision&security=reality&sni=g.co&fp=firefox&pbk=wx-r5S9vfZ8K0WHTlLXi0W_LXQyhovUl7lncHlTi9U0&sid=61#%F0%9F%87%AB%F0%9F%87%AE%20%D0%A4%D0%B8%D0%BD%D0%BB%D1%8F%D0%BD%D0%B4%D0%B8%D1%8F%20%237%28%40hiddifycode%29
 vless://ada7e824-5efe-46f9-bbe9-0568f7798800@82.202.180.130:443?security=reality&sni=api-05.maxcdn.lc&fp=firefox&pbk=w_hrubefrDzoh5rEB3jFTx4j-t7o1HMyyo1bAE1a8D0&sid=316d0a3751f3122d&type=grpc&serviceName=google.storage.v2.Storage&mode=gun#%F0%9F%87%AB%F0%9F%87%B7%20%D0%A4%D1%80%D0%B0%D0%BD%D1%86%D0%B8%D1%8F%20%231%28%40hiddifycode%29
 vless://6f34a071-9a87-0032-b01a-4b5a5c95e552@139.100.213.149:443?security=tls&sni=ez-pz.top&type=ws&path=%2Fws-d3dce97ffc67ffae781a6122#%F0%9F%87%AB%F0%9F%87%B7%20%D0%A4%D1%80%D0%B0%D0%BD%D1%86%D0%B8%D1%8F%20%232%28%40hiddifycode%29
 vless://6f34a071-9a87-0212-b01a-4b5a5c95e552@139.100.213.149:443?security=tls&sni=ez-pz.top&type=ws&path=%2Fws-d3dce97ffc67ffae781a6122#%F0%9F%87%AB%F0%9F%87%B7%20%D0%A4%D1%80%D0%B0%D0%BD%D1%86%D0%B8%D1%8F%20%233%28%40hiddifycode%29
